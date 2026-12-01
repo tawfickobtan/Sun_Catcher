@@ -80,3 +80,4 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r20b** (`logo/judged/r20b-orb-diagonal.png`): arm rising diagonally from the bottom-left, most of the forearm visible; fingertip sits inside the faint outer halo. Toffy hates it.
 - **r21** (`logo/judged/r21-orb-midhand.png`) Toffy: r20a's hand is too big. Arm cut out of the uncropped r20a, scaled to 85% and slid so the fingertip stays where it was; old arm area filled with background from below. Orb and background untouched. Unscored.
 - **r22** (`logo/judged/r22-orb-shifted.png`) Toffy: move the sun a bit right and show more of the hand. Orb moved 73px right; arm slid right by the same amount to reveal all the forearm left from the r20a cutout. Fingertip gap unchanged. Unscored.
+  - Wallpaper (`logo/wallpaper-1920x1080.png`): r22 scaled to 1920 wide (Lanczos) and center-cropped to 16:9; only empty navy trimmed from top and bottom.
