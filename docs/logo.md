@@ -36,3 +36,6 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r5** Toffy: try black and white or techie greys; solid white sun, short curvy triangular rays. Unscored.
   - **r5-bw** (`logo/judged/r5-bw.png`): black background, white sun and arm.
   - **r5-grey** (`logo/judged/r5-grey.png`): charcoal background, softly shaded white sun, silver rays, slate-grey arm.
+- **r6** Toffy (on r5-bw): smaller disc, larger and more triangular rays (minimalist sun), larger hand closer to the sun. Unscored. First attempt discarded (odd extra digit, ray slipping between fingers).
+  - **r6a** (`logo/judged/r6a-bw.png`): balanced; hand and sun similar weight, close clean gap.
+  - **r6b** (`logo/judged/r6b-bw.png`): much larger hand dominating a smaller sun; centering leaves a wide empty right side.
