@@ -74,3 +74,6 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r19b** (`logo/judged/r19b-orb.png`): pure luminous orb, no rays, soft engraved halo.
   - **r19c** (`logo/judged/r19c-durer-rays.png`): Durer-style burst of fine straight engraved rays from a bright core.
   - **r19d** (`logo/judged/r19d-molten.png`): molten plasma sphere in engraved hatching, small flame wisps.
+- **r20** Toffy: r19b is the favourite so far (sun may change later); not enough of the hand is showing. Orb kept; re-centered with mirrored edge fill to avoid seams in the grainy navy. Unscored.
+  - **r20a** (`logo/judged/r20a-orb-bighand.png`): hand and arm about 1.35x larger, from the left.
+  - **r20b** (`logo/judged/r20b-orb-diagonal.png`): arm rising diagonally from the bottom-left, most of the forearm visible; fingertip sits inside the faint outer halo.
