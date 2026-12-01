@@ -3,12 +3,13 @@
 Man's attempt to catch and harness the sun: something so cosmic and so far out of reach. An arm strains toward it, and the sun stays just beyond the fingertips.
 
 ## Hard constraints
-- **Arm reaching in from the left, straining to grab the sun:** tense, clawed fingers, real effort.
+- **Arm always comes straight in from the left edge.** Never diagonal, never from below (Toffy rejected r20b; do not revisit).
 - **Sun just out of reach:** a gap between fingertips and sun, never touching.
-- Sun roughly central; exact crop and centering come later.
+- Sun centered on the canvas.
 
 ## Preferences
-- Style: Japanese brush/ink, like `logo/judged/r0.png` (the favorite so far). Indigo arm, fiery orange sun, cream paper.
+- Current direction (r21): Creation of Adam pointing hand, coloured engraving with sepia hatching, luminous orb sun with no rays, flat midnight-navy background. The sun may still be revisited.
+- Earlier favourite: Japanese brush/ink, like `logo/judged/r0.png`.
 - Hand anatomically correct; nothing stretched or rubbery. Sun must read as a sun, not a ball. No text.
 - Logo practicality is not a goal right now; beauty and meaning are.
 
@@ -76,4 +77,5 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r19d** (`logo/judged/r19d-molten.png`): molten plasma sphere in engraved hatching, small flame wisps.
 - **r20** Toffy: r19b is the favourite so far (sun may change later); not enough of the hand is showing. Orb kept; re-centered with mirrored edge fill to avoid seams in the grainy navy. Unscored.
   - **r20a** (`logo/judged/r20a-orb-bighand.png`): hand and arm about 1.35x larger, from the left.
-  - **r20b** (`logo/judged/r20b-orb-diagonal.png`): arm rising diagonally from the bottom-left, most of the forearm visible; fingertip sits inside the faint outer halo.
+  - **r20b** (`logo/judged/r20b-orb-diagonal.png`): arm rising diagonally from the bottom-left, most of the forearm visible; fingertip sits inside the faint outer halo. Toffy hates it.
+- **r21** (`logo/judged/r21-orb-midhand.png`) Toffy: r20a's hand is too big. Arm cut out of the uncropped r20a, scaled to 85% and slid so the fingertip stays where it was; old arm area filled with background from below. Orb and background untouched. Unscored.
