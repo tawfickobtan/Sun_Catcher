@@ -57,3 +57,6 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r14** Toffy (on r13a/r13b): wrist bend is too much, tone it down. Suns kept; re-centered. Unscored.
   - **r14a** (`logo/judged/r14a-chunky-softwrist.png`): r13a with a gentler wrist; narrowest fingertip gap yet but clean.
   - **r14b** (`logo/judged/r14b-slim-softwrist.png`): r13b with a gentler wrist.
+- **r15** Toffy: r14a's sun with wider ray bases and smaller gaps (still 8 rays), flames should read as fire not leaves, disc less plain; r14b's wrist. Plus a shaded-hand version. Suns re-centered. Unscored.
+  - **r15a** (`logo/judged/r15a-fire-lined.png`): 8 licking flame clusters, swirl-lined disc, line-art hand.
+  - **r15b** (`logo/judged/r15b-fire-shaded.png`): same image with the hand and arm shaded in engraving-style hatching.
