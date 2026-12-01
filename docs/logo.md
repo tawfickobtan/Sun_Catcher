@@ -63,3 +63,9 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r16** Toffy: loves r15b's shaded hand, but the flame-cluster sun no longer reads as a sun. Hand kept; suns re-centered. Unscored.
   - **r16a** (`logo/judged/r16a-shaded-flames.png`): r14a-style single smooth flame rays, hatched to match the hand.
   - **r16b** (`logo/judged/r16b-engraved-sun.png`): classic engraved sun, radiating-line disc and 8 concave-sided hatched points.
+- **r17** Toffy: colour r16a, hand-coloured-engraving style. Uncentered. Toffy: the sun looks like a coin, not a sun.
+  - **r17a** (`logo/judged/r17a-color-black.png`): gold sun, skin-toned hand, black background.
+  - **r17b** (`logo/judged/r17b-color-navy.png`): gold sun, sepia hand, midnight navy background.
+- **r18** Toffy: make the sun actually look like a sun. Coloured hand from r17a kept; sun redrawn as a light source (no rim, blazing core, glow). Suns re-centered. Unscored.
+  - **r18a** (`logo/judged/r18a-color-glow.png`): glowing core with 8 wavy flame rays dissolving into a corona; large.
+  - **r18b** (`logo/judged/r18b-color-splendour.png`): 'sun in splendour', 8 long straight beams alternating with 8 wavy flames. First draft's left beam slid under the fingertip; redone smaller (about half size).
