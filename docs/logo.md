@@ -60,3 +60,6 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r15** Toffy: r14a's sun with wider ray bases and smaller gaps (still 8 rays), flames should read as fire not leaves, disc less plain; r14b's wrist. Plus a shaded-hand version. Suns re-centered. Unscored.
   - **r15a** (`logo/judged/r15a-fire-lined.png`): 8 licking flame clusters, swirl-lined disc, line-art hand.
   - **r15b** (`logo/judged/r15b-fire-shaded.png`): same image with the hand and arm shaded in engraving-style hatching.
+- **r16** Toffy: loves r15b's shaded hand, but the flame-cluster sun no longer reads as a sun. Hand kept; suns re-centered. Unscored.
+  - **r16a** (`logo/judged/r16a-shaded-flames.png`): r14a-style single smooth flame rays, hatched to match the hand.
+  - **r16b** (`logo/judged/r16b-engraved-sun.png`): classic engraved sun, radiating-line disc and 8 concave-sided hatched points.
