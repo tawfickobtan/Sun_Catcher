@@ -53,4 +53,7 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r13** Toffy: try each option. All keep the r12 bent-wrist hand; suns re-centered. Unscored.
   - **r13a** (`logo/judged/r13a-chunky-lined.png`): r11's chunky flames with interior lines, hooked tips softened.
   - **r13b** (`logo/judged/r13b-slim-lined.png`): r12's slim flames with interior lines added.
-  - **r13c** (`logo/judged/r13c-candle.png`): symmetrical candle flames with no lean; came out detached from the disc and with the diagonal flames pointing vertically.
+  - **r13c** (deleted): symmetrical candle flames; Toffy rejected it.
+- **r14** Toffy (on r13a/r13b): wrist bend is too much, tone it down. Suns kept; re-centered. Unscored.
+  - **r14a** (`logo/judged/r14a-chunky-softwrist.png`): r13a with a gentler wrist; narrowest fingertip gap yet but clean.
+  - **r14b** (`logo/judged/r14b-slim-softwrist.png`): r13b with a gentler wrist.
