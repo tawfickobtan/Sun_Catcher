@@ -43,3 +43,6 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r7a** (`logo/judged/r7a-grasp.png`): curled, cupping grasp from the left.
   - **r7b** (`logo/judged/r7b-rising.png`): arm rising from the bottom-left, open hand reaching up.
   - **r7c** (`logo/judged/r7c-adam.png`): Creation of Adam pointing finger from the left.
+- **r8** Toffy loved r7c: draw the sun in the same style as the hand (white fill, fine hand-inked interior contour lines). Hand kept from r7c; sun centered by shifting on the flat black background. Unscored.
+  - **r8a** (`logo/judged/r8a-adam-triangles.png`): the 8 squat triangles, hand-drawn with inner contour lines.
+  - **r8b** (`logo/judged/r8b-adam-flames.png`): Renaissance-style sun with 8 flowing flame rays.
