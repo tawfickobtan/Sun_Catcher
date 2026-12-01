@@ -5,7 +5,7 @@ Man's attempt to catch and harness the sun: something so cosmic and so far out o
 ## Hard constraints
 - **Arm always comes straight in from the left edge.** Never diagonal, never from below (Toffy rejected r20b; do not revisit).
 - **Sun just out of reach:** a gap between fingertips and sun, never touching.
-- Sun centered on the canvas.
+- Sun slightly right of center (r22: orb center about 73px right of center on a 1536px canvas).
 
 ## Preferences
 - Current direction (r21): Creation of Adam pointing hand, coloured engraving with sepia hatching, luminous orb sun with no rays, flat midnight-navy background. The sun may still be revisited.
@@ -79,3 +79,4 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r20a** (`logo/judged/r20a-orb-bighand.png`): hand and arm about 1.35x larger, from the left.
   - **r20b** (`logo/judged/r20b-orb-diagonal.png`): arm rising diagonally from the bottom-left, most of the forearm visible; fingertip sits inside the faint outer halo. Toffy hates it.
 - **r21** (`logo/judged/r21-orb-midhand.png`) Toffy: r20a's hand is too big. Arm cut out of the uncropped r20a, scaled to 85% and slid so the fingertip stays where it was; old arm area filled with background from below. Orb and background untouched. Unscored.
+- **r22** (`logo/judged/r22-orb-shifted.png`) Toffy: move the sun a bit right and show more of the hand. Orb moved 73px right; arm slid right by the same amount to reveal all the forearm left from the r20a cutout. Fingertip gap unchanged. Unscored.
