@@ -46,3 +46,4 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r8** Toffy loved r7c: draw the sun in the same style as the hand (white fill, fine hand-inked interior contour lines). Hand kept from r7c; sun centered by shifting on the flat black background. Unscored.
   - **r8a** (`logo/judged/r8a-adam-triangles.png`): the 8 squat triangles, hand-drawn with inner contour lines.
   - **r8b** (`logo/judged/r8b-adam-flames.png`): Renaissance-style sun with 8 flowing flame rays.
+- **r9** (`logo/judged/r9-adam-flames-thick.png`) Toffy loved r8b: same image with thicker, fuller flame rays. Sun re-centered. Unscored.
