@@ -48,3 +48,4 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
   - **r8b** (`logo/judged/r8b-adam-flames.png`): Renaissance-style sun with 8 flowing flame rays.
 - **r9** (`logo/judged/r9-adam-flames-thick.png`) Toffy loved r8b: same image with thicker, fuller flame rays. Sun re-centered. Unscored.
 - **r10** (`logo/judged/r10-adam-flames-bigdisc.png`) Toffy loved r9: disc a bit bigger (~1.2x). First try made the left ray tuck under the fingertip; second overshot (~1.6x disc, shrunken hand). Third kept the hand size with a clear gap. Sun re-centered. Unscored.
+- **r11** (`logo/judged/r11-adam-flames-short.png`) Toffy (on r10): keep the flame thickness but make the rays shorter. First try shrank the disc and thinned the rays; second kept both. Sun re-centered. Unscored.
