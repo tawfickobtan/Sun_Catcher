@@ -39,3 +39,7 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r6** Toffy (on r5-bw): smaller disc, larger and more triangular rays (minimalist sun), larger hand closer to the sun. Unscored. First attempt discarded (odd extra digit, ray slipping between fingers).
   - **r6a** (`logo/judged/r6a-bw.png`): balanced; hand and sun similar weight, close clean gap.
   - **r6b** (`logo/judged/r6b-bw.png`): much larger hand dominating a smaller sun; centering leaves a wide empty right side.
+- **r7** Toffy (on r6a): fewer triangles with wider bases and shorter points; try other hand orientations. All use 8 squat triangular rays. Unscored.
+  - **r7a** (`logo/judged/r7a-grasp.png`): curled, cupping grasp from the left.
+  - **r7b** (`logo/judged/r7b-rising.png`): arm rising from the bottom-left, open hand reaching up.
+  - **r7c** (`logo/judged/r7c-adam.png`): Creation of Adam pointing finger from the left.
