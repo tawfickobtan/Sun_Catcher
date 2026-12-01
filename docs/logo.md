@@ -27,3 +27,6 @@ A breathtaking Japanese brush-and-ink painting on cream paper. A deep indigo hum
 Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meaning).
 - **r0** (`logo/judged/r0.png`): Toffy's favorite. GPT 7 (7/7), Gemini 6 (7/6), Grok 6 (6/5). Unanimous fix: make the sun vastly larger so it dwarfs the hand.
 - **r1** (`logo/judged/r1.png`): huge sun, small hand, glowing fingertips. Sun cropped off the top-right (breaks centering). GPT 7 (7/8), Gemini 6 (6/6), Grok 7 (7/7). Fixes split: GPT wants a wider gap, Grok a hair's-breadth gap with a more human (less clawed) hand, Gemini a blazing corona instead of folk-art wavy rays.
+- **r2** Toffy: bigger disc relative to rays, whole sun in frame, try both ray styles, judges pick the gap.
+  - **r2a** (`logo/judged/r2a.png`): big disc, short wavy rays. Rays shrank to detached squiggles. GPT 7 (7/8), Gemini 6 (7/6), Grok 5 (6/5).
+  - **r2b** (`logo/judged/r2b.png`): big disc, blazing corona. **Winner**, first round all three at 7. GPT 7 (7/7), Gemini 7 (7/7), Grok 7 (7/8). Fixes: hand reads clawed and slightly monstrous; make it a human hand in real strain (wrist cocked, fingers stretched to their limit) so the gap reads as failure at the last inch.
