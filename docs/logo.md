@@ -50,3 +50,7 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r10** (`logo/judged/r10-adam-flames-bigdisc.png`) Toffy loved r9: disc a bit bigger (~1.2x). First try made the left ray tuck under the fingertip; second overshot (~1.6x disc, shrunken hand). Third kept the hand size with a clear gap. Sun re-centered. Unscored.
 - **r11** (`logo/judged/r11-adam-flames-short.png`) Toffy (on r10): keep the flame thickness but make the rays shorter. First try shrank the disc and thinned the rays; second kept both. Sun re-centered. Unscored.
 - **r12** (`logo/judged/r12-adam-wrist.png`) Toffy (on r11): bend the hand more at the wrist; remove the sharp hooked curl at the flame tips. Wrist now droops like Adam's; flames taper to soft points, but came out slimmer and lost their interior lines. Narrow but clean fingertip gap. Unscored.
+- **r13** Toffy: try each option. All keep the r12 bent-wrist hand; suns re-centered. Unscored.
+  - **r13a** (`logo/judged/r13a-chunky-lined.png`): r11's chunky flames with interior lines, hooked tips softened.
+  - **r13b** (`logo/judged/r13b-slim-lined.png`): r12's slim flames with interior lines added.
+  - **r13c** (`logo/judged/r13c-candle.png`): symmetrical candle flames with no lean; came out detached from the disc and with the diagonal flames pointing vertically.
