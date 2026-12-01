@@ -69,3 +69,8 @@ Judges: GPT 5.6 Sol, Gemini 4 Neon, Grok 4.7. Scores are OVERALL (beauty / meani
 - **r18** Toffy: make the sun actually look like a sun. Coloured hand from r17a kept; sun redrawn as a light source (no rim, blazing core, glow). Suns re-centered. Unscored.
   - **r18a** (`logo/judged/r18a-color-glow.png`): glowing core with 8 wavy flame rays dissolving into a corona; large.
   - **r18b** (`logo/judged/r18b-color-splendour.png`): 'sun in splendour', 8 long straight beams alternating with 8 wavy flames. First draft's left beam slid under the fingertip; redone smaller (about half size).
+- **r19** Toffy: likes the r17 coloured hand, hates the sun; rethink the sun entirely. Four new directions on r17b's navy background, hand kept; suns re-centered. Unscored.
+  - **r19a** (`logo/judged/r19a-astronomy.png`): 19th-century astronomy plate; textured sphere, sunspots, prominences, fine corona.
+  - **r19b** (`logo/judged/r19b-orb.png`): pure luminous orb, no rays, soft engraved halo.
+  - **r19c** (`logo/judged/r19c-durer-rays.png`): Durer-style burst of fine straight engraved rays from a bright core.
+  - **r19d** (`logo/judged/r19d-molten.png`): molten plasma sphere in engraved hatching, small flame wisps.
