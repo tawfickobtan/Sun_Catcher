@@ -30,6 +30,17 @@ export default function App() {
 
   // Viewport & tool controls
   const [drawTool, setDrawTool] = useState<DrawTool>('none');
+  const [showDrawHint, setShowDrawHint] = useState(false);
+
+  useEffect(() => {
+    if (drawTool === 'none') {
+      setShowDrawHint(false);
+      return;
+    }
+    setShowDrawHint(true);
+    const timer = window.setTimeout(() => setShowDrawHint(false), 3500);
+    return () => window.clearTimeout(timer);
+  }, [drawTool]);
   const [basemap, setBasemap] = useState<BasemapMode>('street');
   const [viewState, setViewState] = useState<'after' | 'before'>('after');
   const mapRef = useRef<maplibregl.Map | null>(null);
@@ -195,9 +206,9 @@ export default function App() {
           onChangeViewState={setViewState}
         />
 
-        {/* Active Drawing Instruction Pill */}
-        {drawTool !== 'none' && (
-          <div className="pointer-events-none absolute top-16 left-4 z-30 rounded-full border border-[#1F6E52]/30 bg-[#DFECE6]/95 px-3 py-1 text-xs font-medium text-[#1F6E52] shadow-xs backdrop-blur-md">
+        {/* Active Drawing Instruction Toast (bottom-center, auto-dismisses) */}
+        {showDrawHint && drawTool !== 'none' && (
+          <div className="pointer-events-none absolute bottom-6 left-1/2 z-30 -translate-x-1/2 rounded-full border border-[#1F6E52]/30 bg-[#DFECE6]/95 px-3.5 py-1.5 text-xs font-medium text-[#1F6E52] shadow-sm backdrop-blur-md">
             {drawTool === 'circle'
               ? 'Click and drag on the map to draw a selection circle'
               : 'Click and drag on the map to trace a freehand lasso'}

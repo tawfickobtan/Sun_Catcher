@@ -125,3 +125,18 @@ Upgraded the map rendering architecture from flat 2D footprints + translucent Th
 - `frontend`: `tsc -b && vite build` (`0 errors`).
 - Visual browser verification on `http://localhost:5173`: verified all 6,694 extruded 3D buildings, zero double outlines, zero vertical-wall z-fighting, crisp 137-panel 3D array on `NC-06261`, and clean bottom-right compass/carousel layout.
 
+---
+
+## Session 1 (Addendum 4) — 2026-12-03 (Tool Dropdown Menu & Auto-Dismissing Draw Toast)
+
+### Summary
+Replaced the side-by-side `Circle` and `Lasso` buttons with a compact `Pan / Circle / Lasso` dropdown menu in `SelectionToolbar.tsx`, moved the drawing instruction toast to bottom-center with a 3.5s auto-dismiss timer, and added a `window` `mouseup` fallback in `MapCanvas.tsx` so drags released outside the map still complete cleanly.
+
+### Files Modified
+- `frontend/src/components/SelectionToolbar.tsx` — unified `Pan`, `Circle`, and `Lasso` into a single accessible dropdown menu with descriptions, click-outside close, and `Escape` close.
+- `frontend/src/App.tsx` — moved the drawing hint pill from `top-16 left-4` (which overlapped wrapped toolbar rows) to `bottom-6 left-1/2 -translate-x-1/2` with a 3.5s auto-dismiss timer.
+- `frontend/src/components/MapCanvas.tsx` — tracked `lastLngLat` and added a `window` `mouseup` listener so drags released over the sidebar or toolbar still finish and reset to `Pan`.
+
+### Verification
+- `frontend`: `tsc -b && vite build` (`0 errors`), verified dropdown menu + auto-dismissing toast live in browser.
+

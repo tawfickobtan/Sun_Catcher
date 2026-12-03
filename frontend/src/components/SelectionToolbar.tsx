@@ -1,5 +1,8 @@
+import { useEffect, useRef, useState } from 'react';
 import {
+  ChevronDown,
   CircleDashed,
+  Hand,
   Lasso,
   Map as MapIcon,
   Satellite,
@@ -19,6 +22,17 @@ interface SelectionToolbarProps {
   onChangeViewState: (state: 'after' | 'before') => void;
 }
 
+const TOOL_OPTIONS: {
+  id: DrawTool;
+  label: string;
+  hint: string;
+  icon: typeof Hand;
+}[] = [
+  { id: 'none', label: 'Pan', hint: 'Navigate map & click buildings', icon: Hand },
+  { id: 'circle', label: 'Circle', hint: 'Drag to select a radius', icon: CircleDashed },
+  { id: 'lasso', label: 'Lasso', hint: 'Drag to trace a custom area', icon: Lasso },
+];
+
 export default function SelectionToolbar({
   drawTool,
   onSelectDrawTool,
@@ -29,37 +43,88 @@ export default function SelectionToolbar({
   viewState,
   onChangeViewState,
 }: SelectionToolbarProps) {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setMenuOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('mousedown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('mousedown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [menuOpen]);
+
+  const activeOption = TOOL_OPTIONS.find((t) => t.id === drawTool) ?? TOOL_OPTIONS[0];
+  const ActiveIcon = activeOption.icon;
+  const isDrawing = drawTool !== 'none';
+
   return (
     <div className="absolute top-4 left-4 z-30 flex flex-wrap items-center gap-2 rounded-2xl border border-[#DDD4C7] bg-[#FAF8F5]/94 p-1.5 shadow-[0_4px_16px_rgba(31,27,24,0.08)] backdrop-blur-md">
-      {/* Selection Tools */}
-      <div className="flex items-center gap-1">
+      {/* Mode / Selection Tool Dropdown (Pan, Circle, Lasso) */}
+      <div className="relative flex items-center gap-1" ref={dropdownRef}>
         <button
           type="button"
-          onClick={() => onSelectDrawTool(drawTool === 'circle' ? 'none' : 'circle')}
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-haspopup="menu"
+          aria-expanded={menuOpen}
           className={`flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold transition-colors ${
-            drawTool === 'circle'
+            isDrawing
               ? 'bg-[#1F6E52] text-white'
-              : 'text-[#1F1B18] hover:bg-[#ECE6DC]'
+              : 'bg-[#ECE6DC] text-[#1F1B18] hover:bg-[#E3DACB]'
           }`}
-          title="Click and drag to draw a circular district selection"
+          title="Switch between Pan, Circle, and Lasso tools"
         >
-          <CircleDashed className="h-3.5 w-3.5" />
-          Circle
+          <ActiveIcon className="h-3.5 w-3.5" />
+          <span>{activeOption.label}</span>
+          <ChevronDown
+            className={`h-3.5 w-3.5 transition-transform ${menuOpen ? 'rotate-180' : ''}`}
+          />
         </button>
 
-        <button
-          type="button"
-          onClick={() => onSelectDrawTool(drawTool === 'lasso' ? 'none' : 'lasso')}
-          className={`flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold transition-colors ${
-            drawTool === 'lasso'
-              ? 'bg-[#1F6E52] text-white'
-              : 'text-[#1F1B18] hover:bg-[#ECE6DC]'
-          }`}
-          title="Click and drag to trace a street or irregular compound"
-        >
-          <Lasso className="h-3.5 w-3.5" />
-          Lasso
-        </button>
+        {menuOpen && (
+          <div
+            role="menu"
+            className="absolute top-full left-0 z-40 mt-2 w-52 rounded-2xl border border-[#DDD4C7] bg-[#FAF8F5]/98 p-1.5 shadow-[0_10px_28px_rgba(31,27,24,0.14)] backdrop-blur-md"
+          >
+            {TOOL_OPTIONS.map((opt) => {
+              const Icon = opt.icon;
+              const selected = opt.id === drawTool;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  role="menuitemradio"
+                  aria-checked={selected}
+                  onClick={() => {
+                    onSelectDrawTool(opt.id);
+                    setMenuOpen(false);
+                  }}
+                  className={`flex w-full items-start gap-2.5 rounded-xl px-2.5 py-2 text-left transition-colors ${
+                    selected
+                      ? 'bg-[#DFECE6] text-[#1F6E52]'
+                      : 'text-[#1F1B18] hover:bg-[#EFEAE2]'
+                  }`}
+                >
+                  <Icon className="mt-0.5 h-4 w-4 shrink-0" />
+                  <div className="min-w-0">
+                    <div className="text-xs font-semibold">{opt.label}</div>
+                    <div className="text-[11px] text-[#5C5248]">{opt.hint}</div>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {hasSelection && (
           <button

@@ -94,8 +94,9 @@ export default function MapCanvas({
   const drawingRef = useRef<{
     active: boolean;
     startLngLat: [number, number] | null;
+    lastLngLat: [number, number] | null;
     lassoPoints: [number, number][];
-  }>({ active: false, startLngLat: null, lassoPoints: [] });
+  }>({ active: false, startLngLat: null, lastLngLat: null, lassoPoints: [] });
   const [liveRadiusM, setLiveRadiusM] = useState<number | null>(null);
 
   // Latest props in refs for style.load & event handlers
@@ -493,6 +494,7 @@ export default function MapCanvas({
       drawingRef.current = {
         active: true,
         startLngLat: pt,
+        lastLngLat: pt,
         lassoPoints: [pt],
       };
       setLiveRadiusM(drawTool === 'circle' ? 0 : null);
@@ -501,6 +503,7 @@ export default function MapCanvas({
     const onMouseMove = (e: maplibregl.MapMouseEvent) => {
       if (!drawingRef.current.active) return;
       const cur: [number, number] = [e.lngLat.lng, e.lngLat.lat];
+      drawingRef.current.lastLngLat = cur;
 
       if (drawTool === 'circle' && drawingRef.current.startLngLat) {
         const radius = Math.max(25, distanceMeters(drawingRef.current.startLngLat, cur));
@@ -535,7 +538,7 @@ export default function MapCanvas({
       if (drawTool === 'circle' && drawingRef.current.startLngLat) {
         const endPt: [number, number] = e
           ? [e.lngLat.lng, e.lngLat.lat]
-          : drawingRef.current.startLngLat;
+          : (drawingRef.current.lastLngLat ?? drawingRef.current.startLngLat);
         const radius = Math.max(80, distanceMeters(drawingRef.current.startLngLat, endPt));
         const poly = createCirclePolygon(
           drawingRef.current.startLngLat[0],
@@ -552,14 +555,22 @@ export default function MapCanvas({
       }
     };
 
+    const onWindowMouseUp = () => {
+      if (drawingRef.current.active) {
+        finishDraw();
+      }
+    };
+
     map.on('mousedown', onMouseDown);
     map.on('mousemove', onMouseMove);
     map.on('mouseup', finishDraw);
+    window.addEventListener('mouseup', onWindowMouseUp);
 
     return () => {
       map.off('mousedown', onMouseDown);
       map.off('mousemove', onMouseMove);
       map.off('mouseup', finishDraw);
+      window.removeEventListener('mouseup', onWindowMouseUp);
       map.dragPan.enable();
       canvas.style.cursor = '';
     };
