@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --bg-canvas: #F6F3EE;
+  --bg-surface: #ECE6DC;
+  --bg-elevated: #FAF8F5;
+  --border-hairline: #DDD4C7;
+  --border-strong: #C7BBAE;
+
+  --ink-primary: #1F1B18;
+  --ink-secondary: #5C5248;
+  --ink-muted: #8A7F73;
+
+  --accent-emerald: #1F6E52;
+  --accent-emerald-soft: #DFECE6;
+  --accent-gold: #C58B2A;
+  --accent-gold-soft: #F3E8D2;
+
+  --accent-mauve: #675B6E;
+  --accent-mauve-soft: #E4DFE7;
+  --accent-clay-soft: #EAE0DC;
+
+  --roi-high: #267A5B;
+  --roi-moderate: #C99232;
+  --roi-low: #9C8B7A;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
