@@ -1,1 +1,2 @@
-@MANIFEST.md
+@docs/context.md
+@log.md
