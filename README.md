@@ -97,11 +97,11 @@ backend/.venv/bin/python scripts/preprocess_new_cairo.py --sample
 
 ```text
 Sun_Catcher/
-├── AGENTS.md                         # Agent entrypoint (points to docs/context.md & log.md)
+├── AGENTS.md                         # Agent entrypoint (points to docs/context.md & docs/log.md)
 ├── README.md                         # Project overview & setup instructions
-├── log.md                            # Chronological engineering & agent activity log
 ├── docs/
 │   ├── context.md                    # Full project specification & roadmap
+│   ├── log.md                        # Chronological engineering & agent activity log
 │   ├── UI.md                         # Daylight design system & UX specification
 │   └── provided/                     # Official GIW 2026 hackathon & QGIS PDFs
 ├── data/

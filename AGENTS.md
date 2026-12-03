@@ -1,2 +1,2 @@
 @docs/context.md
-@log.md
+@docs/log.md
