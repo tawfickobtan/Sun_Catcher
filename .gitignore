@@ -1,1 +1,24 @@
 .DS_Store
+
+# Secrets & environment
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Raw geospatial data (3.1 GB GlobalBuildingAtlas shapefiles)
+data/raw/
+
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.log
