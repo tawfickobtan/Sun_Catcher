@@ -1,7 +1,6 @@
 export type RoiTier = 'high' | 'moderate' | 'low';
 export type DrawTool = 'none' | 'circle' | 'lasso';
 export type BasemapMode = 'street' | 'satellite';
-export type ViewLayoutMode = 'split' | 'after' | 'before';
 export type RoofType = 'flat' | 'sloped';
 
 export interface BoundsResponse {

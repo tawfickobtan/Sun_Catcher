@@ -156,4 +156,5 @@ Fixed a WebGL depth-buffer artifact where MapLibre 2D line layers (`highway_path
 - **Follow-up Fix (3D Road Label Overlay & `depthMask`):**
   - `frontend/src/components/MapCanvas.tsx`: Hide OpenFreeMap `highway-name-path`, `highway-name-minor`, and `highway-name-major` symbol layers while inspecting a single building in 3D (`activeBuilding !== null`) so MapLibre's top-pass street text never floats across rooftop solar panels (labels automatically return in District Mode).
   - `frontend/src/components/ThreeSolarLayer.ts`: Call `gl.depthMask(true)` explicitly before `this.renderer.clearDepth()` so `gl.clear(DEPTH_BUFFER_BIT)` is never ignored if MapLibre's previous layer left depth writes disabled.
+- **Cleanup:** Deleted unused legacy `frontend/src/components/SplitViewport.tsx` and unused `ViewLayoutMode` type in `frontend/src/types/solar.ts`; replaced implicit global `GeoJSON.*` references with explicit `import type { Feature, FeatureCollection } from 'geojson'` in `App.tsx`, `MapCanvas.tsx`, and `api/client.ts`.
 

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import type { FeatureCollection } from 'geojson';
 import maplibregl from 'maplibre-gl';
 import {
   analyzeArea,
@@ -26,7 +27,7 @@ const DEFAULT_CENTER: [number, number] = [31.445, 30.001];
 
 export default function App() {
   const [bounds, setBounds] = useState<BoundsResponse | null>(null);
-  const [footprints, setFootprints] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [footprints, setFootprints] = useState<FeatureCollection | null>(null);
 
   // Viewport & tool controls
   const [drawTool, setDrawTool] = useState<DrawTool>('none');

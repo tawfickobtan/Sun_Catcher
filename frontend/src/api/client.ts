@@ -1,3 +1,4 @@
+import type { FeatureCollection } from 'geojson';
 import type {
   AreaAnalysisResponse,
   BoundsResponse,
@@ -21,9 +22,9 @@ export async function fetchBounds(): Promise<BoundsResponse> {
   return handleJson<BoundsResponse>(res);
 }
 
-export async function fetchFootprints(): Promise<GeoJSON.FeatureCollection> {
+export async function fetchFootprints(): Promise<FeatureCollection> {
   const res = await fetch(`${API_BASE}/buildings/footprints`);
-  return handleJson<GeoJSON.FeatureCollection>(res);
+  return handleJson<FeatureCollection>(res);
 }
 
 export async function analyzeArea(

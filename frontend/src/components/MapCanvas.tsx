@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import type { Feature, FeatureCollection } from 'geojson';
 import maplibregl from 'maplibre-gl';
 import type {
   BasemapMode,
@@ -22,7 +23,7 @@ interface MapCanvasProps {
   basemap: BasemapMode;
   drawTool: DrawTool;
   initialCenter: [number, number];
-  footprints: GeoJSON.FeatureCollection | null;
+  footprints: FeatureCollection | null;
   selectionPolygon: GeoJSONPolygon | null;
   buildings: BuildingSummary[];
   activeBuilding: BuildingDetailResponse | null;
@@ -69,7 +70,7 @@ function buildBasemapStyle(basemap: BasemapMode): string | maplibregl.StyleSpeci
   };
 }
 
-const EMPTY_FC: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
+const EMPTY_FC: FeatureCollection = { type: 'FeatureCollection', features: [] };
 
 export default function MapCanvas({
   paneMode,
@@ -122,10 +123,10 @@ export default function MapCanvas({
   selectionPolygonRef.current = selectionPolygon;
   buildingsRef.current = buildings;
 
-  const buildAnalyzedGeoJSON = (): GeoJSON.FeatureCollection => {
+  const buildAnalyzedGeoJSON = (): FeatureCollection => {
     const mode = paneModeRef.current;
     const active = activeBuildingRef.current;
-    const features: GeoJSON.Feature[] = buildingsRef.current.map((b) => {
+    const features: Feature[] = buildingsRef.current.map((b) => {
       const isActive = active?.id === b.id;
       let fillColor: string;
 
