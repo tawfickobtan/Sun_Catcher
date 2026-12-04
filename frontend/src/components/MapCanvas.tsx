@@ -420,7 +420,9 @@ export default function MapCanvas({
   }, [selectionPolygon, paneMode, styleReady]);
 
   // Update analyzed 3D buildings layer (color-coded per AFTER vs BEFORE spec)
-  // and exclude analyzed IDs from context-footprints-3d to eliminate vertical-wall z-fighting
+  // and exclude analyzed IDs from context-footprints-3d to eliminate vertical-wall z-fighting.
+  // Also hide 2D street-name symbol overlays while inspecting a single building in 3D
+  // so MapLibre's top-pass road labels never float across the rooftop solar panels.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !styleReady) return;
@@ -437,6 +439,13 @@ export default function MapCanvas({
         ]);
       } else {
         map.setFilter('context-footprints-3d', null);
+      }
+    }
+
+    const labelVis = activeBuilding ? 'none' : 'visible';
+    for (const lid of ['highway-name-path', 'highway-name-minor', 'highway-name-major']) {
+      if (map.getLayer(lid)) {
+        map.setLayoutProperty(lid, 'visibility', labelVis);
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

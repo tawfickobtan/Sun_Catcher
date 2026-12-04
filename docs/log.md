@@ -153,4 +153,7 @@ Fixed a WebGL depth-buffer artifact where MapLibre 2D line layers (`highway_path
 
 ### Verification
 - `frontend`: `tsc -b && vite build` (`0 errors`), visually verified on `NC-04202` (599 panels) in browser with zero road/footpath bleed-through.
+- **Follow-up Fix (3D Road Label Overlay & `depthMask`):**
+  - `frontend/src/components/MapCanvas.tsx`: Hide OpenFreeMap `highway-name-path`, `highway-name-minor`, and `highway-name-major` symbol layers while inspecting a single building in 3D (`activeBuilding !== null`) so MapLibre's top-pass street text never floats across rooftop solar panels (labels automatically return in District Mode).
+  - `frontend/src/components/ThreeSolarLayer.ts`: Call `gl.depthMask(true)` explicitly before `this.renderer.clearDepth()` so `gl.clear(DEPTH_BUFFER_BIT)` is never ignored if MapLibre's previous layer left depth writes disabled.
 
