@@ -225,6 +225,10 @@ export class ThreeSolarLayer implements maplibregl.CustomLayerInterface {
 
     this.camera.projectionMatrix = m.multiply(l);
     this.renderer.resetState();
+    // MapLibre 2D line layers (e.g. highway_path) write near-plane sublayer values
+    // into the main depth buffer; clear depth so 2D road lines never punch holes in 3D panels
+    // while Three.js still depth-tests panels, frames, and struts against each other.
+    this.renderer.clearDepth();
     this.renderer.render(this.scene, this.camera);
   }
 }

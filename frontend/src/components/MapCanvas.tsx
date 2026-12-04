@@ -217,7 +217,7 @@ export default function MapCanvas({
             'fill-extrusion-color': '#E3DBD0',
             'fill-extrusion-height': ['coalesce', ['get', 'height_m'], 6.5],
             'fill-extrusion-base': 0,
-            'fill-extrusion-opacity': 0.92,
+            'fill-extrusion-opacity': 1,
             'fill-extrusion-vertical-gradient': true,
           },
         });
@@ -268,7 +268,7 @@ export default function MapCanvas({
             'fill-extrusion-color': ['get', 'fillColor'],
             'fill-extrusion-height': ['+', ['coalesce', ['get', 'height_m'], 6.5], 0.06],
             'fill-extrusion-base': 0,
-            'fill-extrusion-opacity': 0.97,
+            'fill-extrusion-opacity': 1,
             'fill-extrusion-vertical-gradient': true,
           },
         });

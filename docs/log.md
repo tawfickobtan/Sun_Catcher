@@ -140,3 +140,17 @@ Replaced the side-by-side `Circle` and `Lasso` buttons with a compact `Pan / Cir
 ### Verification
 - `frontend`: `tsc -b && vite build` (`0 errors`), verified dropdown menu + auto-dismissing toast live in browser.
 
+---
+
+## Session 2 — 2026-12-04 (Fix 2D Road Depth-Buffer Bleed-Through on 3D Solar Panels)
+
+### Summary
+Fixed a WebGL depth-buffer artifact where MapLibre 2D line layers (`highway_path`) punched road/footpath shapes through Three.js 3D solar panels on large footprints (e.g. `NC-04202`), and made all 3D `fill-extrusion` buildings fully opaque (`opacity: 1`).
+
+### Files Modified
+- `frontend/src/components/ThreeSolarLayer.ts` — called `this.renderer.clearDepth()` right before `this.renderer.render(this.scene, this.camera)` so stale near-plane depth values from MapLibre 2D line layers never occlude 3D solar panels while preserving internal Three.js depth testing.
+- `frontend/src/components/MapCanvas.tsx` — updated `context-footprints-3d` and `analyzed-buildings-3d` `fill-extrusion-opacity` to `1` so buildings render solidly without offscreen alpha bleed-through.
+
+### Verification
+- `frontend`: `tsc -b && vite build` (`0 errors`), visually verified on `NC-04202` (599 panels) in browser with zero road/footpath bleed-through.
+
