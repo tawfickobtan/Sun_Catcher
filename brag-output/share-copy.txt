@@ -1,0 +1,2 @@
+5.7 kWh/m² hits Cairo's roofs every day — so we mapped 6,694 real 3D buildings in New Cairo to calculate exact rooftop solar layouts, neighbor shading, and Egypt's 7-tier Tariff Cliff savings in ~100 ms.
+Built for GIW 2026: Making Greater Cairo Greener Through Smart Energy.

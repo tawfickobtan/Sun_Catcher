@@ -1,0 +1,782 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font family used without @font-face declaration: plus jakarta sans. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene-1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene-1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene-2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene-2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene-3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene-3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene-4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene-4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"scene-5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#scene-5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/tawfic.kobtan/My stuff/code/Sun_Catcher/brag-output/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"scene-5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-click\" is 0.01s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.01s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-reveal-1\" is 0.19s but its slot (data-duration) is 0.50s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-reveal-2\" is 0.19s but its slot (data-duration) is 0.50s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-bill-drop\" is 0.11s but its slot (data-duration) is 0.50s — the slot is shortened to the media length when rendered. Set data-duration to ~0.11s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-outro-bell\" is 1.48s but its slot (data-duration) is 1.60s — the slot is shortened to the media length when rendered. Set data-duration to ~1.48s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.222,
+        "selector": "#s1-glow",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 378.65,
+          "top": -391.35,
+          "right": 1541.35,
+          "bottom": 771.35,
+          "width": 1162.7,
+          "height": 1162.7
+        },
+        "containerSelector": "#scene-1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "top": 391.35
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 378.65,
+          "y": -391.35,
+          "width": 1162.7,
+          "height": 1162.7
+        },
+        "firstSeen": 1.222,
+        "lastSeen": 1.222,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.222
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.667,
+        "selector": "#s2-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 72.85,
+          "top": 136.3,
+          "right": 1853.01,
+          "bottom": 1028.4,
+          "width": 1780.15,
+          "height": 892.09
+        },
+        "containerSelector": "div.app-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 88.23,
+          "top": 145.11,
+          "right": 1831.77,
+          "bottom": 1018.86,
+          "width": 1743.54,
+          "height": 873.75
+        },
+        "overflow": {
+          "left": 15.38,
+          "right": 21.24,
+          "top": 8.81,
+          "bottom": 9.54
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "s2-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 72.85,
+          "y": 136.3,
+          "width": 1780.15,
+          "height": 892.09
+        },
+        "firstSeen": 3.667,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          3.667,
+          6.111,
+          8.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 11,
+        "selector": "#s3-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 60.57,
+          "top": 53.33,
+          "right": 1197.8,
+          "bottom": 1021.45,
+          "width": 1137.22,
+          "height": 968.12
+        },
+        "containerSelector": "#s3-left",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 80,
+          "top": 80,
+          "right": 1160,
+          "bottom": 1000,
+          "width": 1080,
+          "height": 920
+        },
+        "overflow": {
+          "left": 19.43,
+          "right": 37.8,
+          "top": 26.67,
+          "bottom": 21.45
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "s3-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 60.57,
+          "y": 53.33,
+          "width": 1137.22,
+          "height": 968.12
+        },
+        "firstSeen": 11,
+        "lastSeen": 11,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.444,
+        "selector": "#s4-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 69.3,
+          "top": 40.88,
+          "right": 1857.81,
+          "bottom": 1038.55,
+          "width": 1788.51,
+          "height": 997.67
+        },
+        "containerSelector": "#s4-frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 76.44,
+          "top": 46.25,
+          "right": 1843.56,
+          "bottom": 1033.75,
+          "width": 1767.12,
+          "height": 987.51
+        },
+        "overflow": {
+          "left": 7.14,
+          "right": 14.25,
+          "top": 5.37,
+          "bottom": 4.8
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "s4-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 69.3,
+          "y": 40.88,
+          "width": 1788.51,
+          "height": 997.67
+        },
+        "firstSeen": 13.444,
+        "lastSeen": 18.333,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          13.444,
+          15.889,
+          18.333
+        ]
+      }
+    ],
+    "duration": 22,
+    "samples": [
+      1.222,
+      3.667,
+      6.111,
+      8.556,
+      11,
+      13.444,
+      15.889,
+      18.333,
+      20.778
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.222,
+      6.111,
+      11,
+      15.889,
+      20.778
+    ],
+    "checked": 26,
+    "passed": 26
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 17 text elements stay under it for 0.5 s or more, the smallest \"6,694 Real 3D Buildings\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "6,694 Real 3D Buildings",
+        "selector": "div.topbar-tag.tabular",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1597.14,
+          "y": 96.99,
+          "width": 199.89,
+          "height": 22.86
+        },
+        "time": 3.75,
+        "times": [
+          0.25,
+          3.75,
+          3.75,
+          4.25,
+          4.25,
+          9,
+          9.375,
+          9.375,
+          10.5,
+          10.5,
+          11.625,
+          11.625,
+          15.5,
+          15.5,
+          15.5,
+          15.5,
+          19.75
+        ],
+        "fontPx": 17.89,
+        "floorPx": 28,
+        "seconds": 5,
+        "elements": [
+          {
+            "selector": "div.topbar-tag.tabular",
+            "text": "6,694 Real 3D Buildings",
+            "fontPx": 17.89,
+            "time": 3.75,
+            "seconds": 5
+          },
+          {
+            "selector": "div.s4-bill-row > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Before · Grid Bill",
+            "fontPx": 18,
+            "time": 15.5,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s4-bill-box.after-box > div:nth-of-type(1)",
+            "text": "After · Solar Active",
+            "fontPx": 18,
+            "time": 15.5,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s4-cliff-badge",
+            "text": "Tariff Cliff Avoided",
+            "fontPx": 19,
+            "time": 15.5,
+            "seconds": 3
+          },
+          {
+            "selector": "div.topbar-title",
+            "text": "Sun_Catcher — New Cairo (5th Settlement)",
+            "fontPx": 19.88,
+            "time": 3.75,
+            "seconds": 5
+          },
+          {
+            "selector": "#s3-card-1 > div:nth-of-type(1)",
+            "text": "District Scope",
+            "fontPx": 20,
+            "time": 9.375,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s3-card-2 > div:nth-of-type(1)",
+            "text": "Clean Generation",
+            "fontPx": 20,
+            "time": 10.5,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s3-card-3 > div:nth-of-type(1)",
+            "text": "Egypt 7-Tier Tariff Impact",
+            "fontPx": 20,
+            "time": 11.625,
+            "seconds": 1.5
+          },
+          {
+            "selector": "#s3-eyebrow",
+            "text": "GUC & 5th Settlement Audit",
+            "fontPx": 21,
+            "time": 9,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#s1-badge",
+            "text": "GIW 2026 · Track 2 · Smart Energy",
+            "fontPx": 22,
+            "time": 0.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.caption-sub",
+            "text": "Select any circle or lasso on the map",
+            "fontPx": 22,
+            "time": 4.25,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-footer.tabular",
+            "text": "487.6 MWh/yr clean yield · 8.8 yr payback · Live hourly neighbor shading",
+            "fontPx": 22,
+            "time": 15.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#s3-card-1 > div:nth-of-type(3)",
+            "text": "Shapely STRtree spatial index · EPSG:32636",
+            "fontPx": 23,
+            "time": 9.375,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s3-card-2 > div:nth-of-type(3)",
+            "text": "1,819 t CO₂/yr offset · 81,864 trees equivalent",
+            "fontPx": 23,
+            "time": 10.5,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s3-card-3 > div:nth-of-type(3)",
+            "text": "19 buildings avoid Egypt's 1,000 kWh/mo Tariff Cliff",
+            "fontPx": 23,
+            "time": 11.625,
+            "seconds": 1.5
+          },
+          {
+            "selector": "#s5-footer-pill",
+            "text": "GIW 2026 Geospatial Innovation Hackathon · New Cairo Pilot",
+            "fontPx": 24,
+            "time": 19.75,
+            "seconds": 2.25
+          },
+          {
+            "selector": "div.caption-label",
+            "text": "GlobalBuildingAtlas LoD1 · 3D Extrusion",
+            "fontPx": 26,
+            "time": 4.25,
+            "seconds": 4.5
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"19 buildings avoid Egypt's 1,000 kWh/mo Tariff Cliff\" (9 words) is on screen 1.56 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "19 buildings avoid Egypt's 1,000 kWh/mo Tariff Cliff",
+        "selector": "#s3-card-3 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1254.93,
+          "y": 866.69,
+          "width": 508.3700000000001,
+          "height": 58
+        },
+        "time": 11.539,
+        "words": 9,
+        "seconds": 1.563,
+        "floorSeconds": 2.4,
+        "measured": [
+          {
+            "time": 11.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.5,
+            "opacity": 0.33,
+            "heightPx": 58
+          },
+          {
+            "time": 11.625,
+            "opacity": 0.8,
+            "heightPx": 58
+          },
+          {
+            "time": 11.75,
+            "opacity": 0.99,
+            "heightPx": 58
+          },
+          {
+            "time": 11.875,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 12,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 12.625,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 12.75,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 12.875,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 13,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 13.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.375,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 176
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
